@@ -11,7 +11,7 @@ Three papers I have worked on that are not published yet. One is accepted for a 
 - **Question:** Which households along the Padma are most vulnerable to flooding, and what makes them so?
 - **Approach:** A household survey in Bagha and Charghat, combined into an index with principal component analysis. It covers social, economic, physical and attitudinal vulnerability.
 
-![Study area boundary in Bagha and Charghat, Rajshahi](figures/flood-study-area-boundary.png)
+![Study area boundary in Bagha and Charghat, Rajshahi](figures/flood-study-area.png)
 
 ## 2. Roadside trees and heat in Meherpur
 
@@ -22,7 +22,7 @@ Three papers I have worked on that are not published yet. One is accepted for a 
 - **Question:** When mature roadside trees are felled to widen a highway, what changes, and who lives with the added heat?
 - **Approach:** Satellite data from before and after the felling, compared by distance from the road and against a control zone.
 
-![Boundary of Meherpur District](figures/meherpur-study-area-boundary.png)
+![Boundary of Meherpur District](figures/meherpur-study-area.png)
 
 ## 3. Green stormwater infrastructure in Rajshahi City
 
@@ -33,7 +33,7 @@ Three papers I have worked on that are not published yet. One is accepted for a 
 - **Question:** Where should a city put rain gardens, floodable parks and permeable streets?
 - **Approach:** GIS layers weighted with the Analytic Network Process, which accounts for how the criteria influence each other.
 
-![Boundary of Rajshahi City](figures/rajshahi-study-area-boundary.png)
+![Boundary of Rajshahi City](figures/rajshahi-study-area.png)
 
 ## Map credits
 
